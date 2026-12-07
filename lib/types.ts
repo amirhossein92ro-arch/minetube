@@ -1,0 +1,5 @@
+export type User = { id: string; username: string; displayName: string; bio: string; accent: string; role: "user" | "admin"; createdAt: string };
+export type Video = { id: string; userId: string; authorName: string; authorUsername: string; title: string; description: string; category: string; createdAt: string; views: number; likes: number; liked: boolean; saved: boolean; status: "pending" | "published" | "rejected" };
+export type Comment = { id: string; videoId: string; userId: string; authorName: string; authorUsername: string; body: string; createdAt: string };
+export type Mod = { slug: string; name: string; title: string; description: string; details: string; category: string; versions: string[]; loaders: string[]; color: string; icon: string; image: string; url: string; features: string[] };
+export const videoCategories = [{ id: "survival", label: "بقا و ماجراجویی" }, { id: "building", label: "ساخت‌وساز" }, { id: "mods", label: "مود و مادپک" }, { id: "tutorial", label: "آموزش" }, { id: "redstone", label: "رداستون" }, { id: "other", label: "سایر" }];
